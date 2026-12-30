@@ -12,10 +12,11 @@ Run python prepare.py with Python 3.10+ to verify and extract the two Cardinal C
 
 ## Changes and attribution
 
-Adapted by JustHari01 on 2026-12-30 from [Chorus Links 1.9.1 by Pepperoni__Jabroni__](https://github.com/Pepperoni-Jabroni/ChorusLinks/tree/0420fe177b0a4f35db1bb589f651fe832515f025). Distributed under the upstream [GNU GPL v3](LICENSE).
+Adapted by JustHari01 on 2026-12-30 from [Chorus Links 1.9.1 by Pepperoni\_\_Jabroni\_\_](https://github.com/Pepperoni-Jabroni/ChorusLinks/tree/0420fe177b0a4f35db1bb589f651fe832515f025). Distributed under the upstream [GNU GPL v3](LICENSE).
 
 Updated item components, loot hooks, recipes, block events and world data. Link locations now belong to each world independently. Replacing a link removes it from the index. Ship generation inserts the link in an empty space without redistributing a full ship template.
 
-Five dedicated server checks passed with the three fruit types, nearest link selection and link replacement. The test bot logged a packet decoding warning and the server logged movement warnings, although server positions matched the expected destinations. Client UI, dimension changes and natural End ship generation remain unverified.
+Five dedicated server checks passed with the three fruit types, nearest link selection and link replacement. The test bot logged a packet decoding warning and the server logged movement warnings, although server positions matched the expected destinations. Pre-bound enchanted fruit reached the correct Overworld and Nether positions in both directions. Two naturally generated End ships contained links at the expected positions after rotation (90 and 180 degrees). Client UI and manual binding remain unverified.
 
 AI tools assisted with porting, testing, icon preparation and documentation.
+
